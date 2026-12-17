@@ -1,1 +1,3 @@
 .DS_Store
+musify/node_modules
+musify/dist
